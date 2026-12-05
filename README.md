@@ -6,15 +6,15 @@
 
 I recently started going to the gym and paying more attention to the nutritional content of the food I eat. When looking for recipes that provide more protein relative to their calories, I wondered whether these recipes are rated differently from other recipes. Healthy food is often assumed to taste worse, but is this actually reflected in how people rate recipes online?
 
-Our project explores the question: **Do recipes with a higher protein-to-calorie ratio receive lower average ratings than other recipes?**
+My project explores the question: **Do recipes with a higher protein-to-calorie ratio receive lower average ratings than other recipes?**
 
 The answer could be useful for people trying to meet their nutritional goals while still finding recipes they enjoy, as well as recipe creators who want to make nutritious meals that appeal to others.
 
-Our data comes from Food.com and was originally collected for a recommender systems research paper at UC San Diego. The recipes dataset contains 83,782 rows, each representing a recipe, while the interactions dataset contains 731,927 rows of user reviews and ratings.
+My data comes from Food.com and was originally collected for a recommender systems research paper at UC San Diego. The recipes dataset contains 83,782 rows, each representing a recipe, while the interactions dataset contains 731,927 rows of user reviews and ratings.
 
-Throughout our analysis, I define high-protein-density recipes as those whose protein-to-calorie ratio is at or above the 75th percentile. This does not necessarily mean that these recipes are low in total calories, since I are measuring protein relative to calories rather than either quantity individually.
+Throughout my analysis, I define high-protein-density recipes as those whose protein-to-calorie ratio is at or above the 75th percentile. This does not necessarily mean that these recipes are low in total calories, since I are measuring protein relative to calories rather than either quantity individually.
 
-The columns most relevant to our analysis are:
+The columns most relevant to my analysis are:
 
 | Column | Description |
 |---|---|
@@ -166,7 +166,7 @@ The mean average rating of high-protein-density recipes was approximately 4.602,
 
 <iframe src="assets/hypothesis-test-perm.html" width="100%" height="500" frameborder="0"></iframe>
 
-None of the 1,000 simulated test statistics were as low as our observed statistic, giving us an empirical p-value of 0.
+None of the 1,000 simulated test statistics were as low as our observed statistic, giving me an empirical p-value of 0.
 
 Since our empirical p-value is below our significance level of 0.05, I reject the null hypothesis. Our results suggest that high-protein-density recipes tend to receive slightly lower average ratings than other recipes.
 
